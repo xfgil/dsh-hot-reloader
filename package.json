@@ -1,6 +1,6 @@
 {
   "name": "dsh-hot-reloader",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "DSH 插件热重载器：改完插件源码即刻生效，无需重启 DeepSeek Harness。补上宿主内置 dsh-hmr 因排除 node_modules 而覆盖不到的第三方插件场景。Hot-reload DSH plugin source without restarting the harness.",
   "private": false,
   "type": "module",
